@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/holstein-pair-ceiling-all-dimensions; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24417313>
+
 # Certified cubic and general-dimensional strong-coupling ceilings for electronic pair correlations in the Holstein model
 Research record: [Certified cubic and general-dimensional strong-coupling ceilings for electronic pair correlations in the Holstein model](https://supermatics.io/research/cubic-all-dimension-pair-ceiling).
 
