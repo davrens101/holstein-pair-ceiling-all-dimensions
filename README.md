@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24417313>
-
 # Certified cubic and general-dimensional strong-coupling ceilings for electronic pair correlations in the Holstein model
+
+Verify the finite checks behind strong-coupling pair-correlation ceilings for the cubic and general-dimensional Holstein models.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python -B replay/replay.py`.
+
 Research record: [Certified cubic and general-dimensional strong-coupling ceilings for electronic pair correlations in the Holstein model](https://doi.org/10.5281/zenodo.24417313).
 
 Davis Rens, SuperMatics (acquired 2026), [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
@@ -150,3 +151,7 @@ AI research agents generated the proofs, the certificate program and the manuscr
 and edits under D. Rens' direction and review, and separate AI systems carried out the
 independent reviews of the argument and of the certificate program, whose comments led to
 several corrections. This preprint has not been peer reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
