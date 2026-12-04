@@ -4,10 +4,10 @@ title: 'Replay supplement for Certified cubic and general-dimensional strong-cou
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24417315
-url: https://supermatics.io/research/cubic-all-dimension-pair-ceiling
+url: https://doi.org/10.5281/zenodo.24417313
 version: 1.0.0
 date-released: 2026-11-21
 license: Apache-2.0
@@ -24,7 +24,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24417313
@@ -35,7 +35,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24412193
@@ -45,7 +45,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24414616
@@ -55,7 +55,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24380128
